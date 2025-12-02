@@ -11,7 +11,7 @@ import Writer from './pages/write'
 
 export default class App extends Component {
   render() {
-    return (
+    return ( 
       <div>
         <Provider store={store}>
           <div>
