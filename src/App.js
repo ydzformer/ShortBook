@@ -11,7 +11,7 @@ import Writer from './pages/write'
 
 export default class App extends Component {
   render() {
-    return (
+    return ( 
       <div>
         <Provider store={store}>
           <div>
@@ -22,9 +22,9 @@ export default class App extends Component {
               <Route path='/' exact component={Home} />
               <Route path='/login' exact component={Login} />
               <Route path='/write' exact component={Writer} />
-              <Suspense >
+              {/* <Suspense >
                 <Route path='/detail/:id' exact component={Detail} />
-              </Suspense>
+              </Suspense> */}
             </Switch>
           </div>
         </Provider>
