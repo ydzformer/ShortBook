@@ -22,9 +22,9 @@ export default class App extends Component {
               <Route path='/' exact component={Home} />
               <Route path='/login' exact component={Login} />
               <Route path='/write' exact component={Writer} />
-              <Suspense >
+              {/* <Suspense >
                 <Route path='/detail/:id' exact component={Detail} />
-              </Suspense>
+              </Suspense> */}
             </Switch>
           </div>
         </Provider>
